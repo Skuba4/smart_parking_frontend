@@ -1,0 +1,148 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #172f2b;
+  background: #f1f5f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  width: min(100% - 2rem, 34rem);
+  margin: clamp(2.5rem, 10vh, 7rem) auto 3rem;
+}
+
+.page-header {
+  margin-bottom: 1.75rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 3rem);
+  line-height: 1.07;
+  letter-spacing: -0.035em;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #d5e0dc;
+  border-radius: 1rem;
+  padding: clamp(1.15rem, 5vw, 2rem);
+  box-shadow: 0 0.5rem 1.6rem #132e230b;
+}
+
+.upload-form {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.upload {
+  display: grid;
+  gap: 0.5rem;
+}
+
+input[type="file"] {
+  width: 100%;
+  min-width: 0;
+  padding: 0.6rem;
+  border: 1px dashed #7e9f95;
+  border-radius: 0.6rem;
+  background: #f4f8f6;
+  color: #37534c;
+  font: inherit;
+  font-size: 0.9375rem;
+}
+
+input[type="file"]::file-selector-button {
+  margin-inline-end: 0.75rem;
+  padding: 0.55rem 0.7rem;
+  border: 0;
+  border-radius: 0.4rem;
+  background: #e0ede7;
+  color: #172f2b;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button {
+  min-height: 3rem;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: #175c49;
+  color: #fff;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:not(:disabled):hover {
+  background: #0e4b3b;
+}
+
+button:disabled {
+  background: #d7e5df;
+  color: #4b625d;
+  cursor: default;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #258c70;
+  outline-offset: 3px;
+}
+
+.result:not(:empty) {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid #d5e0dc;
+}
+
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.feedback {
+  margin: 0;
+  color: #4b625d;
+  line-height: 1.45;
+}
+
+.error {
+  margin-top: 1rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.6rem;
+  background: #fff1ef;
+  color: #8d2921;
+}
+
+.plates {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.plates code {
+  display: block;
+  padding: 0.42rem 0.72rem;
+  border: 1px solid #adc5bb;
+  border-radius: 0.35rem;
+  background: #eff7f3;
+  color: #173c30;
+  font-family: "Cascadia Mono", ui-monospace, monospace;
+  font-size: 1rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+}

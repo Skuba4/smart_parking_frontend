@@ -1,0 +1,12 @@
+name: smart_parking_frontend
+
+services:
+  frontend:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-8080}:80"
+    environment:
+      PARKING_BACKEND_URL: ${PARKING_BACKEND_URL:-http://host.docker.internal:8000}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
